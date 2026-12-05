@@ -1,0 +1,32 @@
+# Python & Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model Checkpoints & Weights (exceed GitHub 100MB limit)
+checkpoint/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Temporary & Office Lock Files
+~$*
+~WRD*.tmp
+*.tmp
+test_write.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dataset / Output folders
+vindr_convnext_512new/
+
+vindr_convnext_512new/
+report_prj/
